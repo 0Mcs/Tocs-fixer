@@ -1,6 +1,6 @@
 # Tocs-fixer
 
-Tweaks that make my day to day easier in Discord Phoenix, they fix a few things in Phoenix that annoy me and I can't stand, it's a personal plugin, but anyone can use it
+Small tweaks that make my day to day in Discord Phoenix easier, born out of things in Phoenix that bother me and I can't stand, I made it for myself, but anyone can use it
 
 ## Install Sunbird
 
