@@ -1,49 +1,49 @@
 # Tocs-fixer
 
-Ajustes para Discord que hacen más cómodo el día a día de su creador. Nació para arreglar varias cosas de Discord que le molestan y no puede soportar. Es un plugin personal, pero cualquiera puede usarlo.
+Tweaks that make my day to day easier in Discord Phoenix, they fix a few things in Phoenix that annoy me and I can't stand, it's a personal plugin, but anyone can use it
 
-## Instalar Sunbird
+## Install Sunbird
 
-1. Entra a [sunbird.tools](https://sunbird.tools/) y elige tu plataforma.
-2. En Linux, ejecuta:
+1. Go to [sunbird.tools](https://sunbird.tools/) and pick your platform
+2. On Linux, run:
 
    ```sh
    curl -fsSL https://assets.sunbird.tools/plugins/install-discord.sh | sh
    ```
 
-3. Abre Discord desde Sunbird. En Windows, macOS y Android el instalador de la página deja todo listo.
+3. Open Phoenix from Sunbird, on Windows, macOS and Android the installer from the page leaves everything ready
 
-## Instalar Tocs-fixer
+## Install Tocs-fixer
 
-1. Descarga [Tocs-fixer.wasm](https://github.com/0Mcs/Tocs-fixer/releases/latest/download/Tocs-fixer.wasm).
-2. En Discord, abre los ajustes de Sunbird, entra a Plugins y pulsa **Install from File**.
-3. Elige el `.wasm` y activa el plugin.
+1. Download [Tocs-fixer.wasm](https://github.com/0Mcs/Tocs-fixer/releases/latest/download/Tocs-fixer.wasm)
+2. In Phoenix, open the Sunbird settings, go to Plugins and press **Install from File**
+3. Pick the `.wasm` and enable the plugin
 
-## Cómo funciona
+## How it works
 
-El plugin añade un botón en el header del canal, un atajo y una página de ajustes. Cada opción se activa o desactiva por separado. Algunas corren en el loader de Sunbird, así que siguen activas aunque el plugin de WebAssembly se desactive.
+The plugin adds a button in the channel header, a shortcut and a settings page, every option turns on or off on its own, some parts run in the Sunbird loader, so they stay on even if the WebAssembly plugin is off
 
-## Opciones
+## Options
 
-- **Header button**: botón al lado de la lista de miembros para mostrar u ocultar la lista de canales.
-- **Ctrl+Shift+C**: atajo para mostrar u ocultar la lista de canales.
-- **Stay collapsed**: recuerda si la lista estaba colapsada al reiniciar.
-- **Last channel per server**: al cambiar de servidor, abre el último canal que tenías abierto ahí.
-- **Hold Alt**: mantén Alt para ver la lista de canales aunque esté colapsada. Se cierra al soltarlo.
-- **Channel ID in header**: muestra el ID del canal en el header en vez del nombre. El ojo de al lado alterna entre nombre e ID y recuerda la elección por servidor.
+- **Header button**: button next to the member list to show or hide the channel list
+- **Ctrl+Shift+C**: shortcut to show or hide the channel list
+- **Stay collapsed**: remembers if the list was collapsed after a restart
+- **Last channel per server**: when switching servers, opens the last channel you had open there
+- **Hold Alt**: hold Alt to see the channel list while collapsed, it closes when you release it
+- **Channel ID in header**: shows the channel ID instead of its name in the header, the eye next to it switches between name and ID and remembers the choice per server
 
-## Atajos
+## Shortcuts
 
-- `Ctrl+Tab`: siguiente servidor.
-- `Ctrl+Shift+Tab`: servidor anterior.
-- `Alt+Abajo` y `Alt+Arriba`: siguiente y anterior canal.
-- `Alt+1` a `Alt+5`: salta al canal 1 a 5 del servidor.
+- `Ctrl+Tab`: next server
+- `Ctrl+Shift+Tab`: previous server
+- `Alt+Down` and `Alt+Up`: next and previous channel
+- `Alt+1` to `Alt+5`: jump to channel 1 to 5 of the server
 
-Los cuatro primeros se pueden cambiar en los ajustes del plugin.
+The first four can be changed in the plugin settings
 
-## Compilar
+## Build
 
-El plugin no compila por su cuenta: vive dentro del workspace de Sunbird. Copia `Cargo.toml` y `src/` en `plugins/Tocs-fixer`, añade `"Tocs-fixer"` a `plugins/Cargo.toml` y ejecuta:
+The plugin doesn't build on its own, it lives inside the Sunbird workspace, copy `Cargo.toml` and `src/` into `plugins/Tocs-fixer`, add `"Tocs-fixer"` to `plugins/Cargo.toml` and run:
 
 ```sh
 cargo run --release -p plugin-pack -- plugins/Tocs-fixer --out dist

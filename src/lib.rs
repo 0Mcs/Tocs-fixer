@@ -214,7 +214,7 @@ struct CollapseChannels;
    platform: "desktop",
    settings: Options,
    grants: [],
-   description: "Tweaks that make Discord easier for the author's day to day.",
+   description: "Tweaks that make my day to day easier in Discord Phoenix.",
    version: "0.5.0",
    author: "@0w_d1",
    enabled: false,
